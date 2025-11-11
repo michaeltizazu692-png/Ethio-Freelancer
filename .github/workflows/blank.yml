@@ -1,0 +1,101 @@
+# This is a bhttps://m<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Creative</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Michael Creative</h1>
+    <nav>
+      <a href="#services">አገልግሎቶች</a>
+      <a href="#portfolio">ስራዎች</a>
+      <a href="#contact">አናግርኝ</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <h2>ለንግድህ ፕሮፌሽናል አገልግሎቶች</h2>
+    <p>ዲዛይን, ቪዲዮ ኤዲቲንግ, ትርጉም, እና ጽሑፍ አገልግሎት እቀርባለሁ።</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>አገልግሎቶቼ</h2>
+    <ul>
+      <li>ዲዛይን</li>
+      <li>ቪዲዮ ኤዲቲንግ</li>
+      <li>ትርጉም</li>
+      <li>ጽሑፍ አገልግሎት</li>
+    </ul>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <h2>ስራዎቼ</h2>
+    <div class="portfolio-grid">
+      <img src="https://via.placeholder.com/300x200.png?text=Project+1" alt="Project 1">
+      <img src="https://via.placeholder.com/300x200.png?text=Project+2" alt="Project 2">
+      <img src="https://via.placeholder.com/300x200.png?text=Project+3" alt="Project 3">
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact">
+    <h2>አናግርኝ</h2>
+    <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+      <label>ስም</label>
+      <input type="text" name="name" placeholder="ስምዎ">
+      <label>ኢሜል</label>
+      <input type="email" name="email" placeholder="you@example.com">
+      <label>መልእክት</label>
+      <textarea name="message" rows="4" placeholder="ጥያቄዎን እዚህ ጻፉ"></textarea>
+      <button type="submit">ላክ</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Michael Creative</p>
+  </footer>
+</body>
+</html>
+ichaeltizazugebre.github.io/ethiofrelancer/asic workflow to help you get started with Actions
+
+name: CI
+
+# Controls when the workflow will run
+on:
+  # Triggers the workflow on push or pull request events but only for the "main" branch
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+jobs:
+  # This workflow contains a single job called "build"
+  build:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v4
+
+      # Runs a single command using the runners shell
+      - name: Run a one-line script
+        run: echo Hello, world!
+
+      # Runs a set of commands using the runners shell
+      - name: Run a multi-line script
+        run: |
+          echo Add other actions to build,
+          echo test, and deploy your project.
